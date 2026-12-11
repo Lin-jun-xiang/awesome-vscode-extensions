@@ -19,3 +19,7 @@
 * You can also create your own custom effects .
 
 <image src="https://user-images.githubusercontent.com/130225999/231623769-d86a09e8-1611-4b38-a6ba-c87aea9bd13f.png" width="60%" />
+
+### JSON & CSV Bench
+
+* View CSV or a JSON array as a table, convert JSON to CSV and back, and format, validate and repair JSON, all locally in VS Code. Free (MIT); optional paid Pro extras. By Wood Between Studio, built with AI assistance. https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.json-csv-bench
