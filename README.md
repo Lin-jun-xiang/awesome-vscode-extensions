@@ -594,4 +594,10 @@ AI-assisted development tools similar to ChatGPT make everyone faster in the dev
 
     <img src="img/2026-01-30-09-58-56.png" width="60%">
 
+### Webin MCP Guard
+
+* 100% offline security scanner & LLM context token cost estimator for `.vscode/mcp.json`, `.cursor/mcp.json`, and `claude_desktop_config.json` inside VS Code, Cursor, and Windsurf.
+* Catches hardcoded API keys (with 1-click `${ENV_VAR}` QuickFix redaction), unpinned `npx`/`uvx` commands, shell wrappers, broad filesystem mounts, and estimates monthly token spend across GPT, Claude, and Gemini models.
+* [Install from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=webin-studio.webin-mcp-guard) · [GitHub CLI & Action](https://github.com/webinstudio-plugins/webin-mcp-guard)
+
 <a href="#top">Back to top</a>
