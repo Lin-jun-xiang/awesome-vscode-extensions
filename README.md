@@ -586,6 +586,8 @@ AI-assisted development tools similar to ChatGPT make everyone faster in the dev
 
 ### VSCode Prompts Chat Extension
 * This VS Code extension allows you to search and copy a large collection of open-source prompt templates from [prompts.chat](https://prompts.chat/) directly in your editor, making it easy to paste them into GitHub Copilot Chat.
+* [AgentCost Guard](https://marketplace.visualstudio.com/items?itemName=IIXLab.agentcost-guard) - Real-time in-editor API secret-leak diagnostics (`sk-`, `ghp_`, `AKIA`, PEM, DB URIs), overnight AI agent burn simulator, and hard USD cap guard for VS Code & Cursor (also on [Open VSX](https://open-vsx.org/extension/iix-ai/agentcost-guard)).
+* [CRAShield](https://marketplace.visualstudio.com/items?itemName=IIXLab.crashield-eu-cra) - Generate EU Cyber Resilience Act (CRA) CycloneDX 1.5 SBOMs and run live Google OSV.dev CVE checks directly inside VS Code & Cursor (also on [Open VSX](https://open-vsx.org/extension/iix-ai/crashield-eu-cra)).
 
 * Instructions
     1. Press `Ctrl+Shift+P` and type `Prompt: Select Prompt`.
