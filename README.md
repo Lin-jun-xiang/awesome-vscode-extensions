@@ -440,6 +440,11 @@ The plugins described below are essential for developers working on Github or Gi
 
 ---
 
+### Verify Citations - Academic DOI Verifier
+
+* Highlights broken, fabricated, or retracted DOIs directly inside Markdown, LaTeX, and BibTeX files via live Crossref and OpenAlex lookups (zero API keys).
+* Open-source MIT extension with prebuilt `.vsix` releases: [lewis-hue/vscode-verify-citations](https://github.com/lewis-hue/vscode-verify-citations)
+
 ## :computer: Remote WSL & Dev Container
 
 ### Remote WSL
