@@ -19,3 +19,9 @@
 * You can also create your own custom effects .
 
 <image src="https://user-images.githubusercontent.com/130225999/231623769-d86a09e8-1611-4b38-a6ba-c87aea9bd13f.png" width="60%" />
+
+### IQ Son Coder
+
+* [IQ Son Coder](https://marketplace.visualstudio.com/items?itemName=iqson.iqson-coder) is an AI coding agent in the VS Code side bar: give it a task in plain language and it reads the project, edits files and runs commands.
+
+* "Ask first" mode asks before each change or command, and the changes of a task can be undone from the panel.
