@@ -19,3 +19,7 @@
 * You can also create your own custom effects .
 
 <image src="https://user-images.githubusercontent.com/130225999/231623769-d86a09e8-1611-4b38-a6ba-c87aea9bd13f.png" width="60%" />
+
+### Pair With Me
+
+* [Pair With Me](https://pairwithme.dev/) is a VS Code extension for live pair programming between VS Code, Cursor, and JetBrains IDEs.
