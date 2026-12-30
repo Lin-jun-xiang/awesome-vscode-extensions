@@ -19,3 +19,9 @@
 * You can also create your own custom effects .
 
 <image src="https://user-images.githubusercontent.com/130225999/231623769-d86a09e8-1611-4b38-a6ba-c87aea9bd13f.png" width="60%" />
+
+### ZeroGraph
+
+* [ZeroGraph](https://github.com/Liebreich-Software/zerograph) is a zero-account, zero-telemetry offline Git commit graph (public and private repos free forever), inline blame, file history, stash/tag viewer, and `%G?` SSH/GPG signed-commit auditor with a zero-dep CLI and SARIF 2.1.0 GitHub Action. *(Maintainer disclosure: core extension is free forever; optional one-time offline Ed25519 Pro/Team/Org tiers add compare/rebase-preview/audit export.)*
+
+<img src="https://raw.githubusercontent.com/Liebreich-Software/zerograph/main/assets/screenshot-1-graph.png" width="60%" />
